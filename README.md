@@ -40,10 +40,16 @@ I teach junior and senior secondary science and love turning abstract concepts i
 </p>
 
 ## 📊 GitHub stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=leowongteacher&show_icons=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leowongteacher&layout=compact" alt="Top Languages" />
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=leowongteacher&show_icons=true&card_width=400" alt="GitHub Stats" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leowongteacher&layout=compact&card_width=400" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 ---
 
