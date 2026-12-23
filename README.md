@@ -8,6 +8,3 @@ A Hong Kong secondary-school science teacher who loves Science, Math and AI.
 - Data analysis for school improvement (Python, R)
 - Electronics projects, pearl cultivation and aquaculture
 
-
-## 📫 Contact
-- leowongteacher@gmail.com
